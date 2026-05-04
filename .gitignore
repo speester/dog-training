@@ -1,0 +1,2 @@
+# Local toolchains (e.g. Node installed for CI/agent)
+.local/
